@@ -1,0 +1,402 @@
+[
+  {
+    "word": "Ahimsa",
+    "sanskrit": "अहिंसा",
+    "pronunciation": "ah-HIM-saa",
+    "word_type": "noun/concept",
+    "short_meaning": "Non-violence towards all living beings",
+    "short_meaning_sanskrit": "किसी भी प्राणी को हानि न पहुँचाना"
+  },
+  {
+    "word": "Prana",
+    "sanskrit": "प्राण",
+    "pronunciation": "PRAA-nah",
+    "word_type": "noun",
+    "short_meaning": "Life force, vital breath energy",
+    "short_meaning_sanskrit": "जीवन शक्ति, प्राणवायु"
+  },
+  {
+    "word": "Ananda",
+    "sanskrit": "आनन्द",
+    "pronunciation": "aa-NUN-dah",
+    "word_type": "noun",
+    "short_meaning": "Pure bliss, supreme divine joy",
+    "short_meaning_sanskrit": "परम आनन्द, शुद्ध सुख"
+  },
+  {
+    "word": "Shanti",
+    "sanskrit": "शान्ति",
+    "pronunciation": "SHAAN-tee",
+    "word_type": "noun",
+    "short_meaning": "Deep inner peace and tranquility",
+    "short_meaning_sanskrit": "गहन आन्तरिक शान्ति"
+  },
+  {
+    "word": "Prema",
+    "sanskrit": "प्रेम",
+    "pronunciation": "PRAY-mah",
+    "word_type": "noun",
+    "short_meaning": "Unconditional love, divine affection",
+    "short_meaning_sanskrit": "निःस्वार्थ प्रेम, दिव्य स्नेह"
+  },
+  {
+    "word": "Karuna",
+    "sanskrit": "करुणा",
+    "pronunciation": "kah-RU-naa",
+    "word_type": "noun",
+    "short_meaning": "Compassion that moves you to act",
+    "short_meaning_sanskrit": "दया, सक्रिय अनुकम्पा"
+  },
+  {
+    "word": "Dhyana",
+    "sanskrit": "ध्यान",
+    "pronunciation": "DHYAA-nah",
+    "word_type": "noun",
+    "short_meaning": "Deep meditation, focused awareness within",
+    "short_meaning_sanskrit": "गहन ध्यान, एकाग्र चिन्तन"
+  },
+  {
+    "word": "Satya",
+    "sanskrit": "सत्य",
+    "pronunciation": "SUT-yah",
+    "word_type": "noun/concept",
+    "short_meaning": "Truth, the ultimate reality",
+    "short_meaning_sanskrit": "सत्य, परम यथार्थ"
+  },
+  {
+    "word": "Vairagya",
+    "sanskrit": "वैराग्य",
+    "pronunciation": "vai-RAAG-yah",
+    "word_type": "noun/concept",
+    "short_meaning": "Detachment, freedom from worldly cravings",
+    "short_meaning_sanskrit": "विरक्ति, सांसारिक आसक्ति से मुक्ति"
+  },
+  {
+    "word": "Seva",
+    "sanskrit": "सेवा",
+    "pronunciation": "SAY-vaa",
+    "word_type": "noun",
+    "short_meaning": "Selfless service to others joyfully",
+    "short_meaning_sanskrit": "निःस्वार्थ सेवा, परोपकार"
+  },
+  {
+    "word": "Kshama",
+    "sanskrit": "क्षमा",
+    "pronunciation": "KSHAH-maa",
+    "word_type": "noun",
+    "short_meaning": "Forgiveness that liberates the soul",
+    "short_meaning_sanskrit": "क्षमा, आत्मा को मुक्त करने वाली"
+  },
+  {
+    "word": "Sthira",
+    "sanskrit": "स्थिर",
+    "pronunciation": "STHI-rah",
+    "word_type": "adjective",
+    "short_meaning": "Steady, stable, unwavering inner strength",
+    "short_meaning_sanskrit": "स्थिर, अडिग, दृढ़"
+  },
+  {
+    "word": "Sankalpa",
+    "sanskrit": "सङ्कल्प",
+    "pronunciation": "sun-KUL-pah",
+    "word_type": "noun",
+    "short_meaning": "Sacred intention born from heart",
+    "short_meaning_sanskrit": "पवित्र संकल्प, हृदय से उत्पन्न निश्चय"
+  },
+  {
+    "word": "Satsang",
+    "sanskrit": "सत्सङ्ग",
+    "pronunciation": "SUT-sung",
+    "word_type": "noun",
+    "short_meaning": "Gathering in truth and goodness",
+    "short_meaning_sanskrit": "सत्य का संग, सज्जनों की संगति"
+  },
+  {
+    "word": "Viveka",
+    "sanskrit": "विवेक",
+    "pronunciation": "vi-VAY-kah",
+    "word_type": "noun",
+    "short_meaning": "Discernment between real and unreal",
+    "short_meaning_sanskrit": "सत्-असत् का विवेक, सद्बुद्धि"
+  },
+  {
+    "word": "Tapas",
+    "sanskrit": "तपस्",
+    "pronunciation": "TUH-pus",
+    "word_type": "noun",
+    "short_meaning": "Burning discipline, transformative inner fire",
+    "short_meaning_sanskrit": "तपस्या, आन्तरिक अग्नि"
+  },
+  {
+    "word": "Shraddha",
+    "sanskrit": "श्रद्धा",
+    "pronunciation": "SHRUD-dhaa",
+    "word_type": "noun",
+    "short_meaning": "Deep faith and sacred trust",
+    "short_meaning_sanskrit": "गहन विश्वास, पवित्र आस्था"
+  },
+  {
+    "word": "Daya",
+    "sanskrit": "दया",
+    "pronunciation": "DUH-yaa",
+    "word_type": "noun",
+    "short_meaning": "Kindness and mercy towards all",
+    "short_meaning_sanskrit": "कृपा, सभी प्राणियों पर दया"
+  },
+  {
+    "word": "Ojas",
+    "sanskrit": "ओजस्",
+    "pronunciation": "OH-jus",
+    "word_type": "noun",
+    "short_meaning": "Vital radiance, inner luminous energy",
+    "short_meaning_sanskrit": "जीवनीय तेज, आन्तरिक ऊर्जा"
+  },
+  {
+    "word": "Santosha",
+    "sanskrit": "सन्तोष",
+    "pronunciation": "sun-TOH-shah",
+    "word_type": "noun/concept",
+    "short_meaning": "Contentment, joy in what is",
+    "short_meaning_sanskrit": "सन्तोष, जो है उसमें प्रसन्नता"
+  },
+  {
+    "word": "Shakti",
+    "sanskrit": "शक्ति",
+    "pronunciation": "SHUK-tee",
+    "word_type": "noun",
+    "short_meaning": "Divine feminine power and energy",
+    "short_meaning_sanskrit": "दिव्य स्त्री शक्ति, ऊर्जा"
+  },
+  {
+    "word": "Sthitaprajna",
+    "sanskrit": "स्थितप्रज्ञ",
+    "pronunciation": "sthi-tah-PRUHG-nyah",
+    "word_type": "noun/adjective",
+    "short_meaning": "One established in steady wisdom",
+    "short_meaning_sanskrit": "स्थिर बुद्धि में स्थित व्यक्ति"
+  },
+  {
+    "word": "Abhaya",
+    "sanskrit": "अभय",
+    "pronunciation": "uh-BHUH-yah",
+    "word_type": "noun/adjective",
+    "short_meaning": "Fearlessness, freedom from all fear",
+    "short_meaning_sanskrit": "निर्भयता, समस्त भय से मुक्ति"
+  },
+  {
+    "word": "Kritajna",
+    "sanskrit": "कृतज्ञ",
+    "pronunciation": "kri-TUHG-nyah",
+    "word_type": "adjective",
+    "short_meaning": "Grateful, one who remembers kindness",
+    "short_meaning_sanskrit": "कृतज्ञ, उपकार मानने वाला"
+  },
+  {
+    "word": "Samatva",
+    "sanskrit": "समत्व",
+    "pronunciation": "suh-MUT-vah",
+    "word_type": "noun/concept",
+    "short_meaning": "Equanimity, balance in all situations",
+    "short_meaning_sanskrit": "समभाव, सभी स्थितियों में सन्तुलन"
+  },
+  {
+    "word": "Bhakti",
+    "sanskrit": "भक्ति",
+    "pronunciation": "BHUK-tee",
+    "word_type": "noun",
+    "short_meaning": "Wholehearted devotion and divine love",
+    "short_meaning_sanskrit": "भक्ति, पूर्ण समर्पण और दिव्य प्रेम"
+  },
+  {
+    "word": "Sukha",
+    "sanskrit": "सुख",
+    "pronunciation": "SOO-khah",
+    "word_type": "noun",
+    "short_meaning": "Happiness, ease, true comfort within",
+    "short_meaning_sanskrit": "सुख, आन्तरिक प्रसन्नता"
+  },
+  {
+    "word": "Chitta",
+    "sanskrit": "चित्त",
+    "pronunciation": "CHIT-tah",
+    "word_type": "noun",
+    "short_meaning": "Mind-stuff, field of consciousness",
+    "short_meaning_sanskrit": "चित्त, चेतना का क्षेत्र"
+  },
+  {
+    "word": "Pratyahara",
+    "sanskrit": "प्रत्याहार",
+    "pronunciation": "prut-yaa-HAA-rah",
+    "word_type": "noun/concept",
+    "short_meaning": "Turning senses inward, sensory withdrawal",
+    "short_meaning_sanskrit": "इन्द्रियों को अन्तर्मुखी करना"
+  },
+  {
+    "word": "Sahaja",
+    "sanskrit": "सहज",
+    "pronunciation": "suh-HUH-jah",
+    "word_type": "adjective",
+    "short_meaning": "Natural, effortless, spontaneously arising",
+    "short_meaning_sanskrit": "स्वाभाविक, सहज रूप से उत्पन्न"
+  },
+  {
+    "word": "Tejas",
+    "sanskrit": "तेजस्",
+    "pronunciation": "TAY-jus",
+    "word_type": "noun",
+    "short_meaning": "Radiant brilliance, fiery inner glow",
+    "short_meaning_sanskrit": "तेज, आन्तरिक दीप्ति"
+  },
+  {
+    "word": "Dharana",
+    "sanskrit": "धारणा",
+    "pronunciation": "DHAA-ruh-naa",
+    "word_type": "noun",
+    "short_meaning": "Focused concentration, holding the mind",
+    "short_meaning_sanskrit": "एकाग्रता, मन को केन्द्रित रखना"
+  },
+  {
+    "word": "Maitri",
+    "sanskrit": "मैत्री",
+    "pronunciation": "MY-tree",
+    "word_type": "noun",
+    "short_meaning": "Loving-kindness, universal friendliness to all",
+    "short_meaning_sanskrit": "मित्रता, सभी के प्रति स्नेहपूर्ण भाव"
+  },
+  {
+    "word": "Atman",
+    "sanskrit": "आत्मन्",
+    "pronunciation": "AAT-mun",
+    "word_type": "noun",
+    "short_meaning": "The true self, eternal soul",
+    "short_meaning_sanskrit": "आत्मा, शाश्वत स्वरूप"
+  },
+  {
+    "word": "Dharma",
+    "sanskrit": "धर्म",
+    "pronunciation": "DHUR-mah",
+    "word_type": "noun/concept",
+    "short_meaning": "Righteous path, cosmic sacred duty",
+    "short_meaning_sanskrit": "धर्म, सत्य का मार्ग, कर्तव्य"
+  },
+  {
+    "word": "Mudita",
+    "sanskrit": "मुदिता",
+    "pronunciation": "moo-DEE-taa",
+    "word_type": "noun",
+    "short_meaning": "Sympathetic joy in others' happiness",
+    "short_meaning_sanskrit": "दूसरों की प्रसन्नता में आनन्द"
+  },
+  {
+    "word": "Nishkama",
+    "sanskrit": "निष्काम",
+    "pronunciation": "nish-KAA-mah",
+    "word_type": "adjective/concept",
+    "short_meaning": "Desireless action, free from expectation",
+    "short_meaning_sanskrit": "निष्काम, फल की अपेक्षा से मुक्त"
+  },
+  {
+    "word": "Spanda",
+    "sanskrit": "स्पन्द",
+    "pronunciation": "SPUN-dah",
+    "word_type": "noun",
+    "short_meaning": "Sacred vibration, divine cosmic pulsation",
+    "short_meaning_sanskrit": "दिव्य स्पन्दन, ब्रह्माण्डीय कम्पन"
+  },
+  {
+    "word": "Samarpana",
+    "sanskrit": "समर्पण",
+    "pronunciation": "suh-MUR-puh-nah",
+    "word_type": "noun",
+    "short_meaning": "Complete surrender to the divine",
+    "short_meaning_sanskrit": "पूर्ण समर्पण, ईश्वर को अर्पण"
+  },
+  {
+    "word": "Upeksha",
+    "sanskrit": "उपेक्षा",
+    "pronunciation": "oo-PAYK-shaa",
+    "word_type": "noun",
+    "short_meaning": "Equanimous observation without attachment",
+    "short_meaning_sanskrit": "तटस्थता, आसक्ति रहित समभाव"
+  },
+  {
+    "word": "Kripa",
+    "sanskrit": "कृपा",
+    "pronunciation": "KRI-paa",
+    "word_type": "noun",
+    "short_meaning": "Divine grace, blessing from beyond",
+    "short_meaning_sanskrit": "ईश्वरीय कृपा, दिव्य अनुग्रह"
+  },
+  {
+    "word": "Smriti",
+    "sanskrit": "स्मृति",
+    "pronunciation": "SMRI-tee",
+    "word_type": "noun",
+    "short_meaning": "Mindful remembrance, sacred memory within",
+    "short_meaning_sanskrit": "स्मृति, सजग स्मरण"
+  },
+  {
+    "word": "Saumanasya",
+    "sanskrit": "सौमनस्य",
+    "pronunciation": "sau-MUH-nus-yah",
+    "word_type": "noun",
+    "short_meaning": "Benevolence, beautiful state of mind",
+    "short_meaning_sanskrit": "सद्भावना, मन की सुन्दर अवस्था"
+  },
+  {
+    "word": "Prajna",
+    "sanskrit": "प्रज्ञा",
+    "pronunciation": "PRUHG-nyaa",
+    "word_type": "noun",
+    "short_meaning": "Transcendent wisdom, intuitive deep knowing",
+    "short_meaning_sanskrit": "प्रज्ञा, अन्तर्ज्ञान, गहन बोध"
+  },
+  {
+    "word": "Nirvana",
+    "sanskrit": "निर्वाण",
+    "pronunciation": "nir-VAA-nah",
+    "word_type": "noun/concept",
+    "short_meaning": "Liberation, extinguishing of all suffering",
+    "short_meaning_sanskrit": "मुक्ति, समस्त दुःखों का निवारण"
+  },
+  {
+    "word": "Soukhya",
+    "sanskrit": "सौख्य",
+    "pronunciation": "SOWK-hyah",
+    "word_type": "noun",
+    "short_meaning": "Well-being, holistic health and ease",
+    "short_meaning_sanskrit": "कल्याण, सम्पूर्ण स्वास्थ्य और सुख"
+  },
+  {
+    "word": "Sakshi",
+    "sanskrit": "साक्षी",
+    "pronunciation": "SAAK-shee",
+    "word_type": "noun",
+    "short_meaning": "Silent witness, pure aware presence",
+    "short_meaning_sanskrit": "साक्षी, मौन द्रष्टा, शुद्ध चेतना"
+  },
+  {
+    "word": "Yukta",
+    "sanskrit": "युक्त",
+    "pronunciation": "YOOK-tah",
+    "word_type": "adjective",
+    "short_meaning": "United, balanced, yoked in harmony",
+    "short_meaning_sanskrit": "युक्त, सन्तुलित, समरस"
+  },
+  {
+    "word": "Chaitanya",
+    "sanskrit": "चैतन्य",
+    "pronunciation": "chai-TUN-yah",
+    "word_type": "noun",
+    "short_meaning": "Pure consciousness, awakened living awareness",
+    "short_meaning_sanskrit": "शुद्ध चेतना, जाग्रत बोध"
+  },
+  {
+    "word": "Sundara",
+    "sanskrit": "सुन्दर",
+    "pronunciation": "SOON-duh-rah",
+    "word_type": "adjective",
+    "short_meaning": "Beautiful, reflecting divine inner grace",
+    "short_meaning_sanskrit": "सुन्दर, दिव्य सौन्दर्य का प्रतिबिम्ब"
+  }
+]

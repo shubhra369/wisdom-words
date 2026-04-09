@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santosha - Wisdom Word 01</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,800;1,300&family=Syne:wght@400;700;800&display=swap');
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #f5f0e8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .card {
+    background: #ffffff;
+    border: 0.5px solid #e8d9c0;
+    border-radius: 24px;
+    padding: 2.5rem 2.2rem 2rem;
+    max-width: 420px;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  /* 1. Tag pill */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff4e0;
+    border-radius: 100px;
+    padding: 4px 12px;
+    margin-bottom: 1.6rem;
+  }
+  .tag-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #e07b00;
+    animation: pulse-dot 2s ease-in-out infinite;
+  }
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+  .tag-text {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #b86a00;
+  }
+
+  /* 2. English word */
+  .word-en {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 800;
+    font-size: 48px;
+    color: #1a1208;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 0.15rem;
+    overflow-wrap: break-word;
+  }
+
+  /* 3. Sanskrit word */
+  .word-sa {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #e07b00;
+    margin-bottom: 0.3rem;
+  }
+
+  /* 4. Phonetic line */
+  .phonetic {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 12px;
+    color: #b0926a;
+    letter-spacing: 0.03em;
+    margin-bottom: 1.4rem;
+  }
+
+  /* 5. Accent bar */
+  .accent-bar {
+    width: 36px;
+    height: 3px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #e07b00, #f5a623);
+    margin-bottom: 1.4rem;
+  }
+
+  /* 6. Tagline English */
+  .tagline-en {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #1a1208;
+    line-height: 1.3;
+    margin-bottom: 0.25rem;
+  }
+
+  /* 7. Tagline Hindi */
+  .tagline-hi {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: #e07b00;
+    margin-bottom: 1.2rem;
+  }
+
+  /* 8. Body English */
+  .body-en {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+    color: #5c4a30;
+    line-height: 1.75;
+    margin-bottom: 0.6rem;
+  }
+
+  /* 9. Body Hindi */
+  .body-hi {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 13px;
+    color: #c8965a;
+    line-height: 1.7;
+    margin-bottom: 1.4rem;
+  }
+
+  /* 10. Footer */
+  .footer {
+    border-top: 0.5px solid #edd9b8;
+    padding-top: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .footer-logo img {
+    height: 112px;
+    width: auto;
+    display: block;
+  }
+  .footer-serial {
+    font-family: 'Syne', sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    color: #ddc49a;
+    letter-spacing: 0.08em;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <!-- 1. Tag pill -->
+  <div class="tag">
+    <span class="tag-dot"></span>
+    <span class="tag-text">niyama &middot; contentment</span>
+  </div>
+
+  <!-- 2. English word -->
+  <h1 class="word-en">Santosha</h1>
+
+  <!-- 3. Sanskrit word -->
+  <p class="word-sa">&#x0938;&#x0902;&#x0924;&#x094B;&#x0937;</p>
+
+  <!-- 4. Phonetic -->
+  <p class="phonetic">[san-toh-shah] &middot; noun</p>
+
+  <!-- 5. Accent bar -->
+  <div class="accent-bar"></div>
+
+  <!-- 6. Tagline English -->
+  <p class="tagline-en">The habit of being happy.</p>
+
+  <!-- 7. Tagline Hindi -->
+  <p class="tagline-hi">&#x092A;&#x094D;&#x0930;&#x0938;&#x0928;&#x094D;&#x0928; &#x0930;&#x0939;&#x0928;&#x0947; &#x0915;&#x0940; &#x0906;&#x0926;&#x0924;&#x0964;</p>
+
+  <!-- 8. Body English -->
+  <p class="body-en">A quiet strength you build when you stop waiting for everything to be perfect before you let yourself feel okay. Not ignoring what hurts, but choosing not to hand your mood to every passing circumstance.</p>
+
+  <!-- 9. Body Hindi -->
+  <p class="body-hi">&#x091C;&#x092C; &#x0906;&#x092A; &#x0939;&#x0930; &#x091A;&#x0940;&#x091C;&#x093C; &#x0915;&#x0947; &#x0938;&#x0939;&#x0940; &#x0939;&#x094B;&#x0928;&#x0947; &#x0915;&#x093E; &#x0907;&#x0902;&#x0924;&#x091C;&#x093C;&#x093E;&#x0930; &#x0915;&#x093F;&#x090F; &#x092C;&#x093F;&#x0928;&#x093E; &#x0916;&#x0941;&#x0926; &#x0915;&#x094B; &#x0920;&#x0940;&#x0915; &#x092E;&#x0939;&#x0938;&#x0942;&#x0938; &#x0915;&#x0930;&#x0928;&#x0947; &#x0926;&#x0947;&#x0924;&#x0947; &#x0939;&#x0948;&#x0902;, &#x0935;&#x0939;&#x0940; &#x0938;&#x0902;&#x0924;&#x094B;&#x0937; &#x0939;&#x0948;&#x0964;</p>
+
+  <!-- 10. Footer -->
+  <div class="footer">
+    <div class="footer-logo">
+      <img src="aol_uae_logo.jpg" alt="Art of Living UAE">
+    </div>
+    <span class="footer-serial">01 / 50</span>
+  </div>
+
+</div>
+
+</body>
+</html>
